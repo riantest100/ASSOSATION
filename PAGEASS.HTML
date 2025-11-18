@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Association Aide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">Aide</h1>
+            <nav>
+                <ul class="nav">
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#about">À propos</a></li>
+                    <li><a href="#demande">Demande</a></li>
+                    <li><a href="#activites">Activités</a></li>
+                    <li><a href="#preinscription">Pré-inscription</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Accueil -->
+        <section id="accueil" class="hero">
+            <div class="container">
+                <h2>Bienvenue chez Association Aide</h2>
+                <p>Un accompagnement simple et sécurisé pour réfugiés et demandeurs d'asile en France.</p>
+                <p>
+                    <a class="btn primary" href="#demande">Aide pour mes démarches</a>
+                    <a class="btn" href="#activites">Voir les Activités</a>
+                </p>
+            </div>
+        </section>
+
+        <!-- À propos -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2>À propos de nous</h2>
+                <p>Association Aide accompagne les réfugiés et demandeurs d'asile dans leurs démarches quotidiennes.</p>
+                <h3>Nos valeurs</h3>
+                <ul>
+                    <li>Confidentialité et respect (RGPD)</li>
+                    <li>Informations claires et accessibles</li>
+                    <li>Orientation vers des partenaires de confiance</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Demande -->
+        <section id="demande" class="section">
+            <div class="container">
+                <h2>Demande d'Aide</h2>
+                <p>Remplissez ce formulaire pour être mis en relation avec une association partenaire.</p>
+                <form method="post" action="#" autocomplete="off">
+                    <label>Prénom</label>
+                    <input type="text" required>
+
+                    <label>Nom</label>
+                    <input type="text" required>
+
+                    <label>Date de naissance</label>
+                    <input type="date">
+
+                    <label>Date d'entrée en France</label>
+                    <input type="date">
+
+                    <label>Email</label>
+                    <input type="email" required>
+
+                    <label>Expliquez votre demande</label>
+                    <textarea rows="4"></textarea>
+
+                    <button type="submit" class="btn primary">Envoyer</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Activités -->
+        <section id="activites" class="section">
+            <div class="container">
+                <h2>Nos activités</h2>
+                <p>Découvrez nos ateliers, formations et cours.</p>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Activité</th>
+                            <th>Lieu</th>
+                            <th>Contact</th>
+                            <th>Type</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Français débutant</td>
+                            <td>Paris</td>
+                            <td>01 23 45 67 89</td>
+                            <td>Langue</td>
+                        </tr>
+                        <tr>
+                            <td>Atelier d'Orientation</td>
+                            <td>Lyon</td>
+                            <td>04 56 78 90 12</td>
+                            <td>Culture</td>
+                        </tr>
+                        <tr>
+                            <td>Compétences numériques</td>
+                            <td>Lille</td>
+                            <td>03 12 34 56 78</td>
+                            <td>Emploi</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Pré-inscription -->
+        <section id="preinscription" class="section">
+            <div class="container">
+                <h2>Pré-inscription</h2>
+                <p>Remplissez vos informations pour la pré-inscription.</p>
+                <form method="post" action="#">
+                    <label>Nom complet</label>
+                    <input type="text" required>
+
+                    <label>Email</label>
+                    <input type="email" required>
+
+                    <label>Pays d'origine</label>
+                    <input type="text" required>
+
+                    <label>Statut</label>
+                    <input type="text">
+
+                    <button type="submit" class="btn primary">Soumettre</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Association Aide - Données protégées (RGPD)</p>
+        </div>
+    </footer>
+</body>
+</html>
